@@ -1,0 +1,22 @@
+[package]
+name = "ruspring-example-basic"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+
+[dependencies]
+ruspring-dev = { version = "0.1", registry = "ruspring" }
+
+# Keep this app independent from the library workspace.
+[workspace]
+
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(rust_analyzer)"] }
+
+[lints.cargo]
+unused_dependencies = "allow"
+
+[profile.dev]
+debug = "line-tables-only"

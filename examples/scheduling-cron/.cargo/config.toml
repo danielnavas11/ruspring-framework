@@ -1,0 +1,3 @@
+
+[registries.ruspring]
+index = "file:///Users/daniel/.ruspring/toolchain/share/ruspring/registry/index"
